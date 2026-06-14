@@ -1,0 +1,13 @@
+[
+    {
+        "id_ticket": 1,
+        "creador": "weylis12",
+        "categoria": "Hardware",
+        "descripcion": "Impresora atascada",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "fecha_creacion": "2026-06-13 19:39:35",
+        "tecnico_asignado": null,
+        "resolucion": ""
+    }
+]

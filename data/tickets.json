@@ -1,0 +1,13 @@
+[
+    {
+        "id_ticket": 1,
+        "creador": "weylis12",
+        "categoria": "Redes",
+        "descripcion": "Redes",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "fecha_creacion": "2026-06-13 20:26:37",
+        "tecnico_asignado": null,
+        "resolucion": ""
+    }
+]
